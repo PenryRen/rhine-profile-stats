@@ -8,6 +8,7 @@
     .tick { fill: #595e54; font-size: 12px }
     .figure { font-weight: 700; letter-spacing: -1.5px }
     .scan { opacity: 0 }
+    .window { transform-origin: 362px 0 }
     @media (prefers-reduced-motion: no-preference) {
       .grid { animation: register .45s ease-out both }
       .metric { animation: register .45s .15s ease-out both }
@@ -28,7 +29,7 @@
       <path d="M0 5 5 0" stroke="#41483a" stroke-opacity=".33" stroke-width=".9"/>
     </pattern>
     <clipPath id="reveal">
-      <g transform="translate(362 0)"><rect class="window" width="555" height="250"/></g>
+      <rect class="window" x="362" width="555" height="250"/>
     </clipPath>
   </defs>
   <rect width="960" height="292" fill="#efece5"/>
