@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub activity · @PenryRen</title>
+  <desc id="desc">2025-12-09 至 2026-12-07，共 218 次贡献，55 个活跃日，11 个公开仓库。单周最高 30 次。</desc>
+  <style>
+    text { fill: #232622; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif }
+    .mono { font-family: Menlo, Consolas, monospace; font-size: 13px }
+    .label { font-size: 14px; font-weight: 700; letter-spacing: 1.2px }
+    .tick { fill: #595e54; font-size: 12px }
+    .figure { font-weight: 700; letter-spacing: -1.5px }
+    .scan { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .grid { animation: register .45s ease-out both }
+      .metric { animation: register .45s .15s ease-out both }
+      .window { animation: open-window 1.25s .25s cubic-bezier(.22,.68,.32,1) both }
+      .scan { animation: sweep 1.25s .25s cubic-bezier(.22,.68,.32,1) both }
+      .pin { animation: register .25s 1.4s both }
+    }
+    @keyframes register { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes open-window { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+    @keyframes sweep {
+      0% { transform: translateX(0); opacity: 0 }
+      8%, 90% { opacity: .9 }
+      100% { transform: translateX(550px); opacity: 0 }
+    }
+  </style>
+  <defs>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0" stroke="#41483a" stroke-opacity=".33" stroke-width=".9"/>
+    </pattern>
+    <clipPath id="reveal">
+      <g transform="translate(362 0)"><rect class="window" width="555" height="250"/></g>
+    </clipPath>
+  </defs>
+  <rect width="960" height="292" fill="#efece5"/>
+  <path d="M16 14h928M16 277h928" stroke="#b4b7aa"/>
+  <path d="M16 14h42m868 263h18" stroke="#272b24" stroke-width="2"/>
+
+  <g transform="translate(30 32)">
+    <rect width="34" height="34" fill="#222722"/>
+    <g fill="none" stroke="#efece5" stroke-width="1.7">
+      <ellipse cx="17" cy="17" rx="12" ry="5" transform="rotate(-35 17 17)"/>
+      <ellipse cx="17" cy="17" rx="12" ry="5" transform="rotate(35 17 17)"/>
+    </g>
+    <circle cx="17" cy="17" r="2.5" fill="#c0d94d"/>
+  </g>
+  <text x="75" y="49" font-size="22" font-weight="800" letter-spacing="-.9">Activity archive</text>
+  <text x="76" y="67" class="mono tick">GITHUB / @PenryRen</text>
+  <text x="929" y="54" text-anchor="end" class="mono">2025-12-09 — 2026-12-07</text>
+  <path d="M31 82h898M329 82v179" stroke="#aaafa2" fill="none"/>
+  <path d="M325 82h8m-4-4v8" stroke="#363b31"/>
+
+  <text x="31" y="110" class="label">TOTAL CONTRIBUTIONS</text>
+  <g class="metric">
+    <text x="27" y="181" class="figure" font-size="78">218</text>
+    <path d="M31 198h270" stroke="#b1b4a9"/>
+    <text x="31" y="231" class="figure" font-size="28">55</text>
+    <text x="164" y="231" class="figure" font-size="28">11</text>
+    <text x="31" y="252" class="mono tick">Active days</text>
+    <text x="164" y="252" class="mono tick">Public repos</text>
+  </g>
+
+  <text x="363" y="107" class="label">WEEKLY CONTRIBUTIONS</text>
+  <text x="929" y="107" class="mono tick" text-anchor="end">PEAK / 30</text>
+  <g class="grid" fill="none" stroke="#c4c7b9" stroke-dasharray="2 4"><path d="M364 119V224"/>
+<path d="M501.5 119V224"/>
+<path d="M639 119V224"/>
+<path d="M776.5 119V224"/>
+<path d="M914 119V224"/>
+<path d="M364 119H914"/>
+<path d="M364 171.5H914"/>
+<path d="M364 224H914"/></g>
+  <g class="mono tick" text-anchor="end">
+    <text x="357" y="123" class="tick">30</text>
+    <text x="357" y="175" class="tick">15</text>
+    <text x="357" y="228" class="tick">0</text>
+  </g>
+  <g clip-path="url(#reveal)">
+    <path d="M364.0,224.0 L374.8,224.0 L385.6,224.0 L396.4,224.0 L407.1,224.0 L417.9,224.0 L428.7,164.5 L439.5,192.5 L450.3,220.5 L461.1,224.0 L471.8,168.0 L482.6,220.5 L493.4,217.0 L504.2,224.0 L515.0,217.0 L525.8,210.0 L536.5,224.0 L547.3,224.0 L558.1,224.0 L568.9,224.0 L579.7,224.0 L590.5,224.0 L601.3,182.0 L612.0,210.0 L622.8,217.0 L633.6,220.5 L644.4,224.0 L655.2,224.0 L666.0,224.0 L676.7,224.0 L687.5,224.0 L698.3,140.0 L709.1,119.0 L719.9,213.5 L730.7,224.0 L741.5,224.0 L752.2,224.0 L763.0,224.0 L773.8,224.0 L784.6,199.5 L795.4,175.0 L806.2,224.0 L816.9,217.0 L827.7,175.0 L838.5,161.0 L849.3,203.0 L860.1,217.0 L870.9,210.0 L881.6,220.5 L892.4,210.0 L903.2,217.0 L914.0,168.0 L914 224H364Z" fill="url(#screen)"/>
+    <path d="M364.0,224.0 L374.8,224.0 L385.6,224.0 L396.4,224.0 L407.1,224.0 L417.9,224.0 L428.7,164.5 L439.5,192.5 L450.3,220.5 L461.1,224.0 L471.8,168.0 L482.6,220.5 L493.4,217.0 L504.2,224.0 L515.0,217.0 L525.8,210.0 L536.5,224.0 L547.3,224.0 L558.1,224.0 L568.9,224.0 L579.7,224.0 L590.5,224.0 L601.3,182.0 L612.0,210.0 L622.8,217.0 L633.6,220.5 L644.4,224.0 L655.2,224.0 L666.0,224.0 L676.7,224.0 L687.5,224.0 L698.3,140.0 L709.1,119.0 L719.9,213.5 L730.7,224.0 L741.5,224.0 L752.2,224.0 L763.0,224.0 L773.8,224.0 L784.6,199.5 L795.4,175.0 L806.2,224.0 L816.9,217.0 L827.7,175.0 L838.5,161.0 L849.3,203.0 L860.1,217.0 L870.9,210.0 L881.6,220.5 L892.4,210.0 L903.2,217.0 L914.0,168.0" fill="none" stroke="#262c24" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <g class="pin"><circle cx="709.1" cy="119.0" r="5" fill="#c0d94d" stroke="#282b23" stroke-width="2"/></g>
+  <path class="scan" d="M364 115v113" stroke="#9fbd32" stroke-width="2"/>
+  <path d="M364 228v4m550-4v4" stroke="#595e54"/>
+  <g class="mono tick">
+    <text x="364" y="251">12.15</text>
+    <text x="639" y="251" text-anchor="middle" class="tick">52 WEEKS</text>
+    <text x="914" y="251" text-anchor="end">12.07</text>
+  </g>
+</svg>
