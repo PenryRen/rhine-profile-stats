@@ -1,13 +1,13 @@
 # Rhine Profile Stats
 
-一张适合 GitHub 个人主页的动态 SVG 统计卡。视觉参考《明日方舟》莱茵生命 PV 中的档案界面。扫描线掠过时逐周显出贡献曲线，随后点亮最近一次周峰值。开启「减少动态效果」会直接显示完整图表。
+一张适合 GitHub 个人主页的动态 SVG 统计卡。视觉参考《明日方舟》莱茵生命 PV 中的档案界面。贡献折线直接显示，扫描线掠过时逐周显出下方的斜纹，随后点亮最近一次周峰值。开启「减少动态效果」会直接显示完整图表。
 
 ![PenryRen 的 GitHub 贡献统计](activity.svg)
 
 ## 嵌入主页
 
 ```markdown
-![我的 GitHub 贡献统计](https://raw.githubusercontent.com/PenryRen/rhine-profile-stats/main/activity.svg)
+![我的 GitHub 贡献统计](https://raw.githubusercontent.com/PenryRen/rhine-profile-stats/main/activity.svg?v=2)
 ```
 
 ## 数据与更新
