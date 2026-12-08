@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub activity · @$login</title>
+  <desc id="desc">$start 至 $end，共 $total 次贡献，$active 个活跃日，$repos 个公开仓库。单周最高 $peak 次。</desc>
+  <style>
+    text { fill: #232622; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif }
+    .mono { font-family: Menlo, Consolas, monospace; font-size: 13px }
+    .label { font-size: 14px; font-weight: 700; letter-spacing: 1.2px }
+    .tick { fill: #595e54; font-size: 12px }
+    .figure { font-weight: 700; letter-spacing: -1.5px }
+    .scan { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .grid { animation: register .45s ease-out both }
+      .metric { animation: register .45s .15s ease-out both }
+      .window { animation: open-window 1.25s .25s cubic-bezier(.22,.68,.32,1) both }
+      .scan { animation: sweep 1.25s .25s cubic-bezier(.22,.68,.32,1) both }
+      .pin { animation: register .25s 1.4s both }
+    }
+    @keyframes register { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes open-window { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+    @keyframes sweep {
+      0% { transform: translateX(0); opacity: 0 }
+      8%, 90% { opacity: .9 }
+      100% { transform: translateX(550px); opacity: 0 }
+    }
+  </style>
+  <defs>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0" stroke="#41483a" stroke-opacity=".33" stroke-width=".9"/>
+    </pattern>
+    <clipPath id="reveal">
+      <g transform="translate(362 0)"><rect class="window" width="555" height="250"/></g>
+    </clipPath>
+  </defs>
+  <rect width="960" height="292" fill="#efece5"/>
+  <path d="M16 14h928M16 277h928" stroke="#b4b7aa"/>
+  <path d="M16 14h42m868 263h18" stroke="#272b24" stroke-width="2"/>
+
+  <g transform="translate(30 32)">
+    <rect width="34" height="34" fill="#222722"/>
+    <g fill="none" stroke="#efece5" stroke-width="1.7">
+      <ellipse cx="17" cy="17" rx="12" ry="5" transform="rotate(-35 17 17)"/>
+      <ellipse cx="17" cy="17" rx="12" ry="5" transform="rotate(35 17 17)"/>
+    </g>
+    <circle cx="17" cy="17" r="2.5" fill="#c0d94d"/>
+  </g>
+  <text x="75" y="49" font-size="22" font-weight="800" letter-spacing="-.9">Activity archive</text>
+  <text x="76" y="67" class="mono tick">GITHUB / @$login</text>
+  <text x="929" y="54" text-anchor="end" class="mono">$start — $end</text>
+  <path d="M31 82h898M329 82v179" stroke="#aaafa2" fill="none"/>
+  <path d="M325 82h8m-4-4v8" stroke="#363b31"/>
+
+  <text x="31" y="110" class="label">TOTAL CONTRIBUTIONS</text>
+  <g class="metric">
+    <text x="27" y="181" class="figure" font-size="78">$total</text>
+    <path d="M31 198h270" stroke="#b1b4a9"/>
+    <text x="31" y="231" class="figure" font-size="28">$active</text>
+    <text x="164" y="231" class="figure" font-size="28">$repos</text>
+    <text x="31" y="252" class="mono tick">Active days</text>
+    <text x="164" y="252" class="mono tick">Public repos</text>
+  </g>
+
+  <text x="363" y="107" class="label">WEEKLY CONTRIBUTIONS</text>
+  <text x="929" y="107" class="mono tick" text-anchor="end">PEAK / $peak</text>
+  <g class="grid" fill="none" stroke="#c4c7b9" stroke-dasharray="2 4">$guides</g>
+  <g class="mono tick" text-anchor="end">
+    <text x="357" y="123" class="tick">$ceiling</text>
+    <text x="357" y="175" class="tick">$mid</text>
+    <text x="357" y="228" class="tick">0</text>
+  </g>
+  <g clip-path="url(#reveal)">
+    <path d="$trace L914 224H364Z" fill="url(#screen)"/>
+    <path d="$trace" fill="none" stroke="#262c24" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <g class="pin">$peak_marker</g>
+  <path class="scan" d="M364 115v113" stroke="#9fbd32" stroke-width="2"/>
+  <path d="M364 228v4m550-4v4" stroke="#595e54"/>
+  <g class="mono tick">
+    <text x="364" y="251">$first_week</text>
+    <text x="639" y="251" text-anchor="middle" class="tick">52 WEEKS</text>
+    <text x="914" y="251" text-anchor="end">$last_week</text>
+  </g>
+</svg>
